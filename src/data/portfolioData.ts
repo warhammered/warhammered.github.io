@@ -138,7 +138,7 @@ export const VISHAN_DATA = {
       impact: "100% data sovereignty, sub-millisecond local latency, zero server subscriptions, and cross-platform desktop releases on Windows, macOS, and Linux with companion mobile support.",
       deliverables: ["Tauri v2 + Rust App Shell", "Local-First Markdown Engine", "P2P Encrypted Mesh Sync", "Infinite Thinking Canvas", "Native Rust MCP Host"],
       techStack: ["Tauri v2", "Rust", "React 19", "TypeScript", "SQLite", "WebRTC P2P", "Tailwind CSS"],
-      liveUrl: "https://tomorrowly-web.wyve-labs.workers.dev"
+      liveUrl: "https://tomorrowly.wyvemedia.com"
     },
     {
       id: "admium",
@@ -156,7 +156,7 @@ export const VISHAN_DATA = {
       impact: "<50ms RTB bidding evaluation, unified attribution across millions of monthly events, and automated campaign optimization with zero infrastructure bloat.",
       deliverables: ["Marketing OS Architecture", "Sub-50ms RTB Telemetry Engine", "Edge Attribution Pipeline", "Multi-Tenant Campaign Dashboard", "Redis State Synchronization"],
       techStack: ["Next.js 15", "TypeScript", "Cloudflare Workers", "Redis", "ClickHouse", "Tailwind CSS", "REST APIs"],
-      liveUrl: "https://admium-landing.wyve-labs.workers.dev"
+      liveUrl: "https://admium.wyvemedia.com"
     },
     {
       id: "wyve-media",
@@ -350,7 +350,7 @@ export const VISHAN_DATA = {
       impact: "Metadata-only transfers, scheduled re-sync of mirrored playlists, and encrypted credentials per connected service.",
       deliverables: ["Track Matching Engine", "Differential Playlist Sync", "Encrypted Credential Store", "Scheduled Mirroring Workflows"],
       techStack: ["React", "Vite", "Cloudflare Workers", "Workflows", "Durable Objects", "D1", "Drizzle", "TypeScript"],
-      liveUrl: "https://tunely-web.wyve-labs.workers.dev"
+      liveUrl: "https://tunely.wyvemedia.com"
     },
     {
       id: "broomed",

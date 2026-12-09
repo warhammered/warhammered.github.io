@@ -37,7 +37,7 @@ export const VISHAN_DATA = {
     email: "vishan@wyvemedia.com",
     phone: "+91 8777429675",
     whatsappUrl: "https://wa.me/918777429675",
-    summary: "Full Stack Developer and systems engineer with deep expertise across modern TypeScript, Rust/Tauri, Next.js, Astro, Cloudflare edge infrastructure, and AI-native developer tooling. Creator of BhaiCode, Tomorrowly, Admium, and DrMeets. Founder at WyVE MEDIA engineering high-converting client platforms, sub-second architectures, and resilient production systems.",
+    summary: "Full Stack Developer and systems engineer with deep expertise across modern TypeScript, Rust/Tauri, Next.js, Astro, Cloudflare edge infrastructure, and AI-native developer tooling. Creator of BhaiCode, Tomorrowly, and Admium. Founder at WyVE MEDIA engineering high-converting client platforms, sub-second architectures, and resilient production systems.",
     agency: "WyVE MEDIA",
     agencyUrl: "https://wyvemedia.com",
     githubUrl: "https://github.com/warhammered",
@@ -85,21 +85,6 @@ export const VISHAN_DATA = {
         "Edge Infrastructure: Standardized all client deployments on Cloudflare Workers, Pages, and R2 object storage with zero cold starts."
       ],
       skills: ["Astro", "React 19", "Cloudflare Pages/Workers", "TypeScript", "Tailwind CSS", "SEO Architecture", "PostHog"]
-    },
-    {
-      id: "drmeets-exp",
-      company: "DrMeets Health",
-      url: "https://drmeets.in",
-      role: "Lead Full Stack Engineer",
-      period: "2025 – 2026",
-      location: "Remote",
-      points: [
-        "Healthcare Marketplace: Engineered end-to-end consultation platform connecting Medical Representatives (MRs) with Doctors for scheduled, paid video appointments.",
-        "7 Portals & Role Architecture: Implemented multi-tenant RBAC across 6 user roles with dedicated portals for MRs, Doctors, Admins, and Onboarding Agents.",
-        "WebRTC Video & Mutex Booking: Built WebRTC encrypted video consultation rooms with Redis mutex slot locking and automated payout escrow workflows.",
-        "REST API & Database: Designed high-throughput REST API on Node.js/PostgreSQL with Prisma ORM and automated WhatsApp appointment reminders."
-      ],
-      skills: ["Next.js 15", "Node.js", "WebRTC", "PostgreSQL", "Prisma", "Redis", "Tailwind CSS"]
     },
     {
       id: "skillo-exp",
@@ -297,24 +282,6 @@ export const VISHAN_DATA = {
       impact: "Instant OCR ingestion for 1,000+ page documents, 4 interactive study modes, AES-256 encrypted personal study vault, and full export compatibility with Canvas LMS.",
       deliverables: ["Infinite Study Canvas", "Cloudflare AI Gateway OCR Ingestion", "Bloom's Taxonomy Generator", "IMS QTI 2.1 Exporter", "Tactile Inking Engine"],
       techStack: ["Next.js 16", "Hono", "Cloudflare Workers", "Cloudflare AI Gateway", "perfect-freehand", "roughjs", "TypeScript"]
-    },
-    {
-      id: "drmeets",
-      title: "DRMEETS",
-      subtitle: "Healthcare video consultation marketplace connecting MRs & licensed Doctors",
-      category: "commercial",
-      categoryLabel: "HealthTech & Video Marketplace",
-      year: "2026",
-      client: "DrMeets Health",
-      role: "Lead Full Stack Engineer",
-      image: "/images/projects/drmeets.webp",
-      summary: "Architected and engineered DrMeets, a comprehensive multi-tenant healthcare consultation platform eliminating hospital corridor waiting times for Medical Representatives (MRs) through scheduled, paid video consultations with licensed Doctors.",
-      challenge: "Designing a multi-tenant role-based platform supporting 6 distinct user roles across 7 specialized portals, handling complex time-slot locking, automated payout escrow formulas, and low-latency WebRTC video rooms.",
-      solution: "Built a high-performance REST API backend on Node.js/PostgreSQL with Redis mutex slot locking, WebRTC peer-to-peer encrypted video rooms, and a responsive Next.js 15 doctor/MR dashboard.",
-      impact: "Streamlined medical representative meeting schedules across hundreds of clinics, reducing wait times from hours to instantaneous scheduled appointments.",
-      deliverables: ["7 Specialized Portals", "WebRTC Video Rooms", "Automated Escrow & Payout Engine", "Multi-Tenant Role RBAC", "Doctor Availability Grid"],
-      techStack: ["Next.js 15", "React 19", "Node.js", "WebRTC", "PostgreSQL", "Prisma", "Redis", "Tailwind CSS"],
-      liveUrl: "https://drmeets.in"
     },
     {
       id: "innerly",

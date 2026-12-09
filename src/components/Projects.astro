@@ -42,11 +42,13 @@ const featuredProjects = VISHAN_DATA.projects;
           <!-- Mockup Frame with Authentic iOS Glass Card Architecture (Stable, zero heavy hover lift) -->
           <div class="w-full rounded-2xl overflow-hidden ios-glass-card shadow-2xl">
             <!-- Browser-like preview window with subtle glass top bar -->
-            <div class="w-full px-4 py-2.5 bg-white/[0.04] border-b border-white/10 backdrop-blur-md flex items-center">
-              <span class="text-[11px] font-mono text-white/40 truncate">
-                {projectUrl ? projectUrl.replace(/^https?:\/\//, '').replace(/\/$/, '') : 'private build — no public deploy'}
-              </span>
-            </div>
+            {projectUrl && (
+              <div class="w-full px-4 py-2.5 bg-white/[0.04] border-b border-white/10 backdrop-blur-md flex items-center">
+                <span class="text-[11px] font-mono text-white/40 truncate">
+                  {projectUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+                </span>
+              </div>
+            )}
             
             <div class="w-full aspect-[16/10] sm:aspect-[16/10] overflow-hidden bg-black/40 relative group/preview">
               <img 
@@ -55,12 +57,6 @@ const featuredProjects = VISHAN_DATA.projects;
                 class="w-full h-full object-cover object-top"
                 loading={idx < 2 ? "eager" : "lazy"}
               />
-              {project.image?.includes('placeholder') && (
-                <div class="absolute bottom-3 right-3 sm:bottom-4 sm:right-4 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg bg-black/60 border border-white/10 backdrop-blur-md flex items-center gap-2 pointer-events-none">
-                  <span class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-amber-400 animate-pulse"></span>
-                  <span class="font-mono text-[9px] sm:text-[10px] text-white/60 uppercase tracking-wider">{project.title.toLowerCase()} // capture pending</span>
-                </div>
-              )}
             </div>
           </div>
 

@@ -128,7 +128,7 @@ export const VISHAN_DATA = {
       year: "2026",
       client: "BhaiCode Community & Open Source",
       role: "Creator & Lead Developer",
-      image: "/images/bhaicode-landing.png",
+      image: "/images/projects/bhaicode.webp",
       summary: "Engineered BhaiCode, an AI-native Developer Tool and AgentOS featuring a dynamic model router (@bhaicode/router) with Active Gemini 3 models via Cloudflare AI Gateway, typesafe/jev-router System One decision engine, Fast Gear / Heavy Gear orchestration, Monaco Editor AST inspector, and a sandboxed WebAssembly execution VM.",
       challenge: "Min-maxing LLM token and inference cost per unit of code output while ensuring reliable, deterministic code execution without blind model escalation or prompt hallucination.",
       solution: "Built a native task intermediate representation (IR) layer, context planner, and multi-model router on Cloudflare Workers AI Gateway, coupled with an in-browser Monaco AST evaluator and WebAssembly JIT runtime.",
@@ -146,14 +146,14 @@ export const VISHAN_DATA = {
       year: "2026",
       client: "Tomorrowly Community & Open Source",
       role: "Creator & Lead Developer",
-      image: "/images/projects/portfolio-tomorrowly.png",
+      image: "/images/projects/tomorrowly.webp",
       summary: "Architected and engineered Tomorrowly, an open-source, sovereign local-first personal knowledge management workspace built with Tauri v2, Rust, and React. Combines plain local markdown notes, relational databases, an infinite thinking canvas, zero-cost P2P local Wi-Fi mesh sync, and native Model Context Protocol (MCP) AI host integration.",
       challenge: "Providing seamless multi-device synchronization and infinite spatial thinking without locking user thoughts into proprietary cloud databases or exposing private notes to telemetry.",
       solution: "Engineered an offline-first architecture using local filesystem markdown storage, SQLite, WebRTC peer-to-peer relay for LAN/WAN synchronization without cloud fees, and a local Rust Model Context Protocol (MCP) server.",
       impact: "100% data sovereignty, sub-millisecond local latency, zero server subscriptions, and cross-platform desktop releases on Windows, macOS, and Linux with companion mobile support.",
       deliverables: ["Tauri v2 + Rust App Shell", "Local-First Markdown Engine", "P2P Encrypted Mesh Sync", "Infinite Thinking Canvas", "Native Rust MCP Host"],
       techStack: ["Tauri v2", "Rust", "React 19", "TypeScript", "SQLite", "WebRTC P2P", "Tailwind CSS"],
-      liveUrl: "https://tomorrowly.pages.dev",
+      liveUrl: "https://tomorrowly-web.wyve-labs.workers.dev",
       githubUrl: "https://github.com/TomorrowlyApp/tomorrowly"
     },
     {
@@ -165,14 +165,14 @@ export const VISHAN_DATA = {
       year: "2026",
       client: "Admium Technologies",
       role: "Co-Founder & Lead Developer",
-      image: "/images/admium-landing.png",
+      image: "/images/projects/admium.webp",
       summary: "Engineered Admium, an all-in-one marketing operating system and high-velocity ad-tech engine featuring real-time bidding (RTB) telemetry, sub-50ms attribution pipelines, audience segmentation graphs, and unified multi-channel campaign analytics.",
       challenge: "Processing high-volume ad bid requests, conversion tracking events, and multi-touch attribution calculations with sub-50ms latency across global edge points without data loss.",
       solution: "Built a distributed edge-native telemetry pipeline with Cloudflare Workers, Redis real-time state synchronization, ClickHouse columnar analytics, and a reactive Next.js 15 command dashboard.",
       impact: "<50ms RTB bidding evaluation, unified attribution across millions of monthly events, and automated campaign optimization with zero infrastructure bloat.",
       deliverables: ["Marketing OS Architecture", "Sub-50ms RTB Telemetry Engine", "Edge Attribution Pipeline", "Multi-Tenant Campaign Dashboard", "Redis State Synchronization"],
       techStack: ["Next.js 15", "TypeScript", "Cloudflare Workers", "Redis", "ClickHouse", "Tailwind CSS", "REST APIs"],
-      liveUrl: "https://admium-landing.pages.dev"
+      liveUrl: "https://admium-landing.wyve-labs.workers.dev"
     },
     {
       id: "wyve-media",
@@ -183,7 +183,7 @@ export const VISHAN_DATA = {
       year: "2026",
       client: "WyVE MEDIA",
       role: "Founder & Lead Full Stack Engineer",
-      image: "/images/wyvemedia-landing.png",
+      image: "/images/projects/wyve-media.webp",
       summary: "Designed, built, and launched the official platform for WyVE MEDIA, engineering high-performance web applications, brand identities, and AI products with sub-second page loads and 100/100 Google Lighthouse scores.",
       challenge: "Creating an authoritative, cutting-edge agency presence that demonstrates extreme technical mastery, conversion-driven typography, and zero layout shift on all viewports.",
       solution: "Built with Astro 7, React 19, Tailwind CSS, Google GenAI interactive AI chat consultation section, and Cloudflare Pages/Workers edge deployment.",
@@ -201,7 +201,7 @@ export const VISHAN_DATA = {
       year: "2025",
       client: "Skillo Learning",
       role: "Full Stack Lead",
-      image: "https://cdn.wyvemedia.com/portfolio-skillo.webp",
+      image: "/images/projects/skillo.webp",
       summary: "Developed the full-stack architecture for Skillo, a multi-tenant talent marketplace connecting job seekers, corporate employers, and educational institutions with AI-powered resume parsing and ML candidate skill scoring.",
       challenge: "Handling multi-tenant organizational hierarchies with disparate candidate databases, role permissions, and complex drag-and-drop recruitment stage boards.",
       solution: "Constructed a modular Next.js 15 + React 19 architecture with Prisma ORM, dnd-kit sortable pipeline stages, Google AI SDK resume extractors, and automated transactional emails.",
@@ -219,7 +219,7 @@ export const VISHAN_DATA = {
       year: "2026",
       client: "Express Wagon Logistics",
       role: "Founder & Full Stack Engineer (WyVE MEDIA)",
-      image: "https://cdn.wyvemedia.com/portfolio-express-wagon.webp",
+      image: "/images/projects/express-wagon.webp",
       summary: "Designed and built Express Wagon, a high-converting logistics and next-day freight management platform with real-time rate calculator and dynamic content management.",
       challenge: "Empowering logistics dispatchers to update routes, freight pricing tiers, and regional coverage without code deployments while preserving fast frontend delivery.",
       solution: "Integrated modular Sanity CMS and Tina CMS content schemas with an Astro/React frontend and automated WhatsApp/email lead dispatch.",
@@ -237,7 +237,7 @@ export const VISHAN_DATA = {
       year: "2026",
       client: "VIP Placement Services",
       role: "Founder & Full Stack Engineer (WyVE MEDIA)",
-      image: "https://cdn.wyvemedia.com/portfolio-vipplacement.webp",
+      image: "/images/projects/vipplacement.webp",
       summary: "Engineered a modern luxury residential staffing and domestic care booking platform with instant requirement matching, background verification workflows, and conversion-optimized candidate scheduling.",
       challenge: "Designing a high-trust, frictionless onboarding flow for families requiring verified, experienced domestic healthcare and household staff on short notice.",
       solution: "Built a responsive platform with Astro, Tailwind CSS, and Cloudflare Pages edge delivery, coupled with WhatsApp Cloud API direct inquiry routing.",
@@ -255,7 +255,7 @@ export const VISHAN_DATA = {
       year: "2025",
       client: "Shaniya Cables Group",
       role: "Founder & Lead Full Stack Engineer (WyVE MEDIA)",
-      image: "https://cdn.wyvemedia.com/portfolio-shaniya.webp",
+      image: "/images/projects/shaniya-cables.webp",
       summary: "Developed an enterprise B2B product catalog and quotation engine for Shaniya Cables, featuring dynamic cable SKU specifications, electrical conductivity charts, and instant B2B quotation generation.",
       challenge: "Structuring thousands of industrial electrical parameters (voltage grades, conductor resistance, insulation thickness) into an intuitive, filterable mobile experience.",
       solution: "Engineered responsive technical data sheet viewers, edge-cached product imagery on Cloudflare R2, and streamlined inquiry routing to direct sales desks.",
@@ -273,14 +273,14 @@ export const VISHAN_DATA = {
       year: "2026",
       client: "Unitherm Heating Systems",
       role: "Founder & Lead Full Stack Engineer (WyVE MEDIA)",
-      image: "https://cdn.wyvemedia.com/portfolio-unitherm.webp",
+      image: "/images/projects/unitherm.webp",
       summary: "Engineered a comprehensive digital platform for Unitherm Heating Systems showcasing heavy industrial furnaces, heat treatment processes, energy telemetry monitoring, and B2B quotation workflows.",
       challenge: "Presenting complex thermodynamic engineering data, industrial furnace specifications, and process certifications in a fast, accessible, mobile-first broadsheet format.",
       solution: "Crafted a static-first Astro architecture deployed to Cloudflare Pages with responsive specification tables, interactive temperature calculation modules, and instant RFP inquiry forms.",
       impact: "100% Core Web Vitals score, sub-500ms initial render, and a 45% increase in high-value industrial quotation requests.",
       deliverables: ["Industrial Equipment Catalog", "Thermal Spec Matrix", "Cloudflare Edge Deployment", "B2B RFP Inquiry Pipeline"],
       techStack: ["Astro", "React", "Cloudflare Pages", "Tailwind CSS", "TypeScript"],
-      liveUrl: "https://unitherm-landing.pages.dev"
+      liveUrl: "https://unitherm.wyvemedia.com"
     },
     {
       id: "quizzeria",
@@ -297,8 +297,7 @@ export const VISHAN_DATA = {
       solution: "Built a distributed chunking pipeline with Cloudflare AI Gateway + BYOK routing, roughjs and perfect-freehand tactile drawing engine, IMS QTI 2.1 standard export archive generator, and Anki flashcard deck sync.",
       impact: "Instant OCR ingestion for 1,000+ page documents, 4 interactive study modes, AES-256 encrypted personal study vault, and full export compatibility with Canvas LMS.",
       deliverables: ["Infinite Study Canvas", "Cloudflare AI Gateway OCR Ingestion", "Bloom's Taxonomy Generator", "IMS QTI 2.1 Exporter", "Tactile Inking Engine"],
-      techStack: ["Next.js 16", "Hono", "Cloudflare Workers", "Cloudflare AI Gateway", "perfect-freehand", "roughjs", "TypeScript"],
-      liveUrl: "https://quizzeria.app"
+      techStack: ["Next.js 16", "Hono", "Cloudflare Workers", "Cloudflare AI Gateway", "perfect-freehand", "roughjs", "TypeScript"]
     },
     {
       id: "drmeets",
@@ -309,7 +308,7 @@ export const VISHAN_DATA = {
       year: "2026",
       client: "DrMeets Health",
       role: "Lead Full Stack Engineer",
-      image: "/images/projects/placeholder.svg",
+      image: "/images/projects/drmeets.webp",
       summary: "Architected and engineered DrMeets, a comprehensive multi-tenant healthcare consultation platform eliminating hospital corridor waiting times for Medical Representatives (MRs) through scheduled, paid video consultations with licensed Doctors.",
       challenge: "Designing a multi-tenant role-based platform supporting 6 distinct user roles across 7 specialized portals, handling complex time-slot locking, automated payout escrow formulas, and low-latency WebRTC video rooms.",
       solution: "Built a high-performance REST API backend on Node.js/PostgreSQL with Redis mutex slot locking, WebRTC peer-to-peer encrypted video rooms, and a responsive Next.js 15 doctor/MR dashboard.",
@@ -333,8 +332,7 @@ export const VISHAN_DATA = {
       solution: "Engineered lightweight Three.js/Rapier physics scenes with level-of-detail optimizations, coupled with Upstash Redis caching and Supabase/Neon PostgreSQL data pipelines.",
       impact: "Sub-80ms API response times, seamless offline-first mobile sync via Expo, and highly engaging 3D mental wellness visualizations.",
       deliverables: ["React Native / Expo Mobile App", "Next.js 15 Full-Stack WebApp", "React Three Fiber 3D Scenes", "Supabase & Prisma Database", "Clerk Multi-Device Auth"],
-      techStack: ["Next.js 15", "React Native", "Expo", "React Three Fiber", "Supabase", "Neon PostgreSQL", "Prisma", "Clerk"],
-      liveUrl: "https://innerly-landing.pages.dev"
+      techStack: ["Next.js 15", "React Native", "Expo", "React Three Fiber", "Supabase", "Neon PostgreSQL", "Prisma", "Clerk"]
     },
     {
       id: "quantedge-ai",
@@ -351,8 +349,7 @@ export const VISHAN_DATA = {
       solution: "Architected a high-throughput Python/FastAPI async ingestion pipeline with WebSocket feeds, Redis real-time state caching, and an intuitive React dashboard with risk exposure sliders.",
       impact: "Detected 1,500+ daily arbitrage opportunities with automated Dutching calculators and instant risk parity alerts.",
       deliverables: ["Real-Time Odds Ingestion Pipeline", "Mathematical Hedge & Dutching Engine", "Interactive Risk Dashboard", "WebSocket Alert Rig"],
-      techStack: ["Python", "FastAPI", "React", "WebSocket", "Redis", "PostgreSQL", "Tailwind CSS", "Docker"],
-      liveUrl: "https://quantedge.ai"
+      techStack: ["Python", "FastAPI", "React", "WebSocket", "Redis", "PostgreSQL", "Tailwind CSS", "Docker"]
     },
     {
       id: "wapbot",
@@ -369,8 +366,7 @@ export const VISHAN_DATA = {
       solution: "Engineered an event-driven Node.js backend with PostgreSQL, Payload CMS for dynamic content, Dialogflow NLP, and Prisma ORM.",
       impact: "Automated 80%+ of repetitive customer inquiries for onboarded businesses with instant lead qualification.",
       deliverables: ["WhatsApp Cloud API Webhook Engine", "Dialogflow Intent Router", "Multi-Agent Team Inbox", "Payload CMS Content Hub"],
-      techStack: ["Node.js", "Dialogflow", "PostgreSQL", "Payload CMS", "Prisma", "Tailwind CSS"],
-      liveUrl: "https://wapbot.io"
+      techStack: ["Node.js", "Dialogflow", "PostgreSQL", "Payload CMS", "Prisma", "Tailwind CSS"]
     },
     {
       id: "phicam",

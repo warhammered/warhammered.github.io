@@ -34,7 +34,9 @@ const featuredProjects = VISHAN_DATA.projects;
 
     <!-- Project List -->
     <div class="space-y-16 sm:space-y-36">
-      {featuredProjects.map((project, idx) => (
+      {featuredProjects.map((project, idx) => {
+        const projectUrl = project.liveUrl ?? project.githubUrl;
+        return (
         <article class="flex flex-col gap-5">
           
           <!-- Mockup Frame with Authentic iOS Glass Card Architecture (Stable, zero heavy hover lift) -->
@@ -42,7 +44,7 @@ const featuredProjects = VISHAN_DATA.projects;
             <!-- Browser-like preview window with subtle glass top bar -->
             <div class="w-full px-4 py-2.5 bg-white/[0.04] border-b border-white/10 backdrop-blur-md flex items-center">
               <span class="text-[11px] font-mono text-white/40 truncate">
-                {project.liveUrl ? project.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '') : 'private build — no public deploy'}
+                {projectUrl ? projectUrl.replace(/^https?:\/\//, '').replace(/\/$/, '') : 'private build — no public deploy'}
               </span>
             </div>
             
@@ -69,9 +71,9 @@ const featuredProjects = VISHAN_DATA.projects;
               <span class="text-white/50 font-normal"> – {project.subtitle}</span>
             </h3>
 
-            {project.liveUrl && (
+            {projectUrl && (
               <a 
-                href={project.liveUrl} 
+                href={projectUrl} 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 class="self-start sm:self-auto inline-flex items-center justify-center gap-1.5 px-4 py-1.5 rounded-xl ios-glass-pill hover:brightness-125 text-white text-xs sm:text-sm font-dmsans font-medium transition-all shrink-0"
@@ -97,7 +99,8 @@ const featuredProjects = VISHAN_DATA.projects;
           </div>
 
         </article>
-      ))}
+        );
+      })}
     </div>
 
   </div>

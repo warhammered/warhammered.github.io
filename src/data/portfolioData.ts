@@ -153,8 +153,7 @@ export const VISHAN_DATA = {
       impact: "100% data sovereignty, sub-millisecond local latency, zero server subscriptions, and cross-platform desktop releases on Windows, macOS, and Linux with companion mobile support.",
       deliverables: ["Tauri v2 + Rust App Shell", "Local-First Markdown Engine", "P2P Encrypted Mesh Sync", "Infinite Thinking Canvas", "Native Rust MCP Host"],
       techStack: ["Tauri v2", "Rust", "React 19", "TypeScript", "SQLite", "WebRTC P2P", "Tailwind CSS"],
-      liveUrl: "https://tomorrowly-web.wyve-labs.workers.dev",
-      githubUrl: "https://github.com/TomorrowlyApp/tomorrowly"
+      liveUrl: "https://tomorrowly-web.wyve-labs.workers.dev"
     },
     {
       id: "admium",
@@ -366,8 +365,61 @@ export const VISHAN_DATA = {
       solution: "Developed custom camera shaders and TFLite inference delegates in Flutter/Dart, directly interfacing with native camera buffers.",
       impact: "Seamless live viewfinder rendering with instant golden ratio framing for mobile photographers.",
       deliverables: ["Live Fibonacci Composition Shader", "TFLite Real-Time Object Detector", "Flutter Cross-Platform Engine", "Native Camera Buffer Pipeline"],
-      techStack: ["Flutter", "Dart", "TensorFlow Lite", "Computer Vision", "CameraX"],
-      liveUrl: "https://github.com/warhammered/phicam"
+      techStack: ["Flutter", "Dart", "TensorFlow Lite", "Computer Vision", "CameraX"]
+    },
+    {
+      id: "tunely",
+      title: "TUNELY",
+      subtitle: "Cross-platform playlist migration and continuous sync",
+      category: "saas-apps",
+      categoryLabel: "Music Library Sync Platform",
+      year: "2026",
+      client: "Tunely",
+      role: "Creator & Full-Stack Engineer",
+      image: "/images/projects/tunely.webp",
+      summary: "Built Tunely, a cross-platform music library migration service that moves playlists between streaming services as metadata-only transfers, matches tracks across catalogues that disagree on titles and versions, then keeps every mirrored playlist in sync after the first move.",
+      challenge: "Matching tracks across streaming catalogues that identify the same song differently, and keeping mirrored playlists current without duplicating entries or deleting a user's tracks.",
+      solution: "Engineered differential synchronisation on Cloudflare Workers with Workflows and Durable Objects, D1 and Drizzle for state, encrypted storage for per-service credentials, and safeguards that block accidental playlist deletion. React and Vite frontend.",
+      impact: "Metadata-only transfers, scheduled re-sync of mirrored playlists, and encrypted credentials per connected service.",
+      deliverables: ["Track Matching Engine", "Differential Playlist Sync", "Encrypted Credential Store", "Scheduled Mirroring Workflows"],
+      techStack: ["React", "Vite", "Cloudflare Workers", "Workflows", "Durable Objects", "D1", "Drizzle", "TypeScript"],
+      liveUrl: "https://tunely.app"
+    },
+    {
+      id: "broomed",
+      title: "BROOMED",
+      subtitle: "Open-source local-first AI file organizer for the desktop",
+      category: "saas-apps",
+      categoryLabel: "Local-First Desktop App",
+      year: "2026",
+      client: "Open Source (MIT)",
+      role: "Creator & Lead Developer",
+      image: "/images/projects/placeholder.svg",
+      summary: "Built Broomed, an open-source desktop app that reorganises messy directories into an explainable structure: a budgeted, symlink-safe scan, per-file classification by content and context, and moves planned as previewable operations that execute atomically with hash verification and a journaled undo history.",
+      challenge: "Cleaning up large folders without bulk renames a user cannot inspect or reverse, and without sending file contents off the device.",
+      solution: "Rust core for filesystem traversal, path validation and atomic operations, a Tauri shell for the native UI, React frontend and SQLite for the journal. Classification runs locally, with cloud providers only when configured.",
+      impact: "Every planned operation carries a reason and confidence before execution, changes are atomic and reversible from the journal, and bundles build for Windows, macOS and Linux.",
+      deliverables: ["Rust Filesystem Core", "Tauri Desktop Shell", "Previewable Move Plans", "Journaled History & Undo", "Local Classification Pipeline"],
+      techStack: ["Rust", "Tauri", "React", "SQLite", "TypeScript"],
+      githubUrl: "https://github.com/warhammered/broomed"
+    },
+    {
+      id: "regravity",
+      title: "REGRAVITY",
+      subtitle: "Native multi-account and isolated parallel profile manager for Google Antigravity",
+      category: "saas-apps",
+      categoryLabel: "Desktop Profile Manager",
+      year: "2026",
+      client: "Open Source (MIT)",
+      role: "Creator",
+      image: "/images/projects/placeholder.svg",
+      summary: "Built Regravity, a native desktop manager that runs several Google Antigravity accounts side by side as isolated profiles, with instant session hot-swapping, parallel windows and a direct Google OAuth flow that keeps a proxy out of the request path.",
+      challenge: "Keeping multiple signed-in Antigravity accounts isolated from each other while still letting a user swap sessions instantly and keep windows running in parallel.",
+      solution: "Desktop tooling in Python and TypeScript that provisions isolated profile directories, drives Google OAuth directly and orchestrates side-by-side windows, with no proxy between the app and Google.",
+      impact: "Hot-swappable accounts, side-by-side windows and a zero-proxy OAuth path, packaged for Windows, macOS and Linux.",
+      deliverables: ["Isolated Profile Manager", "Direct Google OAuth Flow", "Session Hot-Swap", "Parallel Window Orchestration"],
+      techStack: ["Python", "TypeScript", "OAuth"],
+      githubUrl: "https://github.com/warhammered/regravity"
     }
   ] as Project[]
 };

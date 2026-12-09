@@ -383,7 +383,7 @@ export const VISHAN_DATA = {
       impact: "Metadata-only transfers, scheduled re-sync of mirrored playlists, and encrypted credentials per connected service.",
       deliverables: ["Track Matching Engine", "Differential Playlist Sync", "Encrypted Credential Store", "Scheduled Mirroring Workflows"],
       techStack: ["React", "Vite", "Cloudflare Workers", "Workflows", "Durable Objects", "D1", "Drizzle", "TypeScript"],
-      liveUrl: "https://tunely.app"
+      liveUrl: "https://tunely-web.wyve-labs.workers.dev"
     },
     {
       id: "broomed",
@@ -401,6 +401,7 @@ export const VISHAN_DATA = {
       impact: "Every planned operation carries a reason and confidence before execution, changes are atomic and reversible from the journal, and bundles build for Windows, macOS and Linux.",
       deliverables: ["Rust Filesystem Core", "Tauri Desktop Shell", "Previewable Move Plans", "Journaled History & Undo", "Local Classification Pipeline"],
       techStack: ["Rust", "Tauri", "React", "SQLite", "TypeScript"],
+      liveUrl: "https://broomed.app",
       githubUrl: "https://github.com/warhammered/broomed"
     },
     {
